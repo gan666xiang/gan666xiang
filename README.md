@@ -22,6 +22,10 @@
   - 治理 2100 Hz 回调抢占 Python GIL 引发的 40% RPC 丢包，压测恢复 **100% 零丢包**。
   - 绕过 `/body_cloud` 0.58 m 盲区，直订原始 `/livox/lidar` 动态扣桌面提取箱顶前沿，近距稳停 **`X=0.27~0.29 m, Y≈0.00 m`**；基于 17 维 CSV 波形定位并根治抱箱纯横移自绊，回位精度 **`4.1~5.0 cm / 2.8°~3.7°`**。
 
+**🎬 实机全自动搬箱闭环演示**（点击直接在线播放）：
+
+https://github.com/user-attachments/assets/160bfaf4-6b71-4853-afd4-bf9f7fdff6ac
+
 ---
 
 ### 2. 🚁 [uav-mdc610-autonomy](https://github.com/gan666xiang/uav-mdc610-autonomy) — 华为 MDC610 异构平台无人机自主感知与跨核通信核心模块
@@ -33,6 +37,14 @@
   - 实现自定义二进制 **NCLink UDP** 逐字节状态机解析、300 MB 自动轮转二进制黑匣子与 10 Hz 无线遥测速率解耦，基于 `shutdown(SHUT_RDWR)` 与条件变量谓词实现多线程优雅退出。
   - 解决 MBUF 共享内存池耗尽断流与 16 位无符号航向角溢出；编写 `Clang aarch64` 交叉编译与 `setsid` + `trap EXIT` 事务型多进程守护脚本。
 
+**🎬 实机试飞视频 1：户外多障碍自主避障飞行实录**
+
+https://github.com/user-attachments/assets/09e2677c-1c85-4891-9804-2e714cc2b3ab
+
+**🎬 实机试飞视频 2：自主起降与悬停稳定性测试**
+
+https://github.com/user-attachments/assets/66cfa711-02f0-45d7-883b-4b57bad1312d
+
 ---
 
 ### 3. 🏍️ [self-balancing-two-wheeler-ros2](https://github.com/gan666xiang/self-balancing-two-wheeler-ros2) — 基于 ROS 2 与 SocketCAN 的低速自平衡两轮车抗扰控制系统
@@ -42,6 +54,14 @@
 - **控制算法与实车验证**：
   - 针对近零速侧偏模型奇异性，在固定转向约束下设计 **三阶 LESO ADRC 抗扰控制器**（适配正反转不对称名义增益），并在 19 组实车记录中验证抗挂物扰动性能（侧倾角标准差 `0.417°`，后轮转矩 RMS `10.776 N·m`，优于同工况 LQR）。
   - 集成 **Decoupled Roll MPC-ESO**（Eigen Cholesky 求解）与车速观测器，配套 GTest 单元测试与 Python 数值一致性验证。
+
+**🎬 实车测试视频 1：户外低速直线行驶自平衡测试**
+
+https://github.com/user-attachments/assets/43234c2f-a6f7-4be5-8a85-0185f6394ea3
+
+**🎬 实车测试视频 2：原地定车抗扰自平衡近景测试**
+
+https://github.com/user-attachments/assets/66fd769b-6c14-4281-949d-be20e97fe75e
 
 ---
 
